@@ -73,7 +73,7 @@ a, summary { transition: color .18s ease, background-color .18s ease; }
 .sections-nav a:hover, .footer-row a:hover { text-decoration: underline; }
 .languages { gap: .12rem; padding: .18rem; border: 1px solid var(--line); border-radius: .5rem; }
 .languages a { padding: .26rem .55rem; border-radius: .32rem; font: 600 .82rem/1.5 var(--mono); }
-.languages a:hover { background: #e2eaf0; }
+.languages a:not([aria-current]):hover { background: #e2eaf0; }
 .languages [aria-current="page"] { color: white; background: var(--navy); }
 
 .hero { background: var(--navy); color: var(--paper); }

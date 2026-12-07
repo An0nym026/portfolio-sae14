@@ -4,6 +4,8 @@ Projet de première année de BUT Réseaux & Télécommunications à l’IUT de 
 
 ## Consulter le site
 
+Le portfolio est publié sur GitHub Pages. [Version française](https://an0nym026.github.io/portfolio-sae14/) · [English version](https://an0nym026.github.io/portfolio-sae14/en/index.html)
+
 Ouvrir `index.html` dans un navigateur. Le bouton EN ouvre la version anglaise. Les deux pages et le texte de la carte se consultent également hors ligne. Pour lire la carte originale sur Bubbl.us, une connexion est nécessaire.
 
 | Fichier | Rôle |
