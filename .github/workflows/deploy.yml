@@ -1,4 +1,4 @@
-name: Publier le portfolio
+name: Déployer le site SAE 1.4
 
 on:
   push:
